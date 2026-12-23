@@ -28,7 +28,7 @@ A dark color theme for Visual Studio Code built from scratch. It uses a warm dar
 ```bash
 npm run package
 # or npx @vscode/vsce package
-code --install-extension dark-theme-0.1.0.vsix
+code --install-extension xinztao-dark-theme-0.1.0.vsix
 ```
 
 ### Validate the theme
