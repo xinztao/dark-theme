@@ -28,7 +28,7 @@
 ```bash
 npm run package
 # 或 npx @vscode/vsce package
-code --install-extension dark-theme-0.1.0.vsix
+code --install-extension xinztao-dark-theme-0.1.0.vsix
 ```
 
 ### 校验主题
