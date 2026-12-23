@@ -1,0 +1,48 @@
+{
+  "name": "dark-theme",
+  "displayName": "Dark Theme",
+  "description": "A warm dark color theme for Visual Studio Code with an orange accent palette, syntax highlighting and built-in semantic highlighting support.",
+  "version": "0.1.0",
+  "publisher": "xinztao",
+  "license": "BSD-3-Clause",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "color-theme",
+    "syntax-highlighting",
+    "semantic-highlighting",
+    "orange"
+  ],
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#1C1814",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xinztao/dark-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xinztao/dark-theme/issues"
+  },
+  "homepage": "https://github.com/xinztao/dark-theme#readme",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Dark Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dark-theme-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "validate": "node scripts/validate-theme.mjs",
+    "package": "npx @vscode/vsce package"
+  }
+}
